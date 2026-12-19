@@ -4,6 +4,11 @@ Collect all the treasure in the dungeon!  Can you make it to the second level?  
 
 ![Alt Text](https://img.itch.zone/aW1hZ2UvMTMwOTAzMS84MTUwMjU3LmdpZg==/original/gBnCOD.gif)
 
+# Ports
+
+* [PortMaster port](https://portmaster.games/port/?name=wizardchase) for [Linux-based handhelds](https://portmaster.games/), ported by [Cebion](https://github.com/Cebion).
+* [Amiga port](https://alama456.itch.io/wizard-chase-aga), ported by [MAZ](https://alama456.itch.io/). [Watch the Amiga gameplay video](https://www.youtube.com/watch?v=Vv_J8oA6N8U&time_continue=143&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Falama456.itch.io%2F).
+
 # Credits:
 * Art assets from [0x72.itch.io/dungeontileset-ii]( https://0x72.itch.io/dungeontileset-ii)
 * Music from  [xdeviruchi.itch.io/8-bit-fantasy-adventure-music-pack]( https://xdeviruchi.itch.io/8-bit-fantasy-adventure-music-pack)
